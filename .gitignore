@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node
+node_modules/
+dist/
+.eslintcache
+
+# Logs
+*.log
+*.pid
+
+# Other
+.antigravitycli/
+crm-system/backend/crm.db
